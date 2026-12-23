@@ -1,0 +1,17 @@
+Mission Impossible: Not So Impossible - How to Play
+Objective:
+After pressing the Start button, you start inside a reactor room.
+Your goal is to activate both control units, start the reactor and escape through the door before the reactor overloads.
+Controls:
+ - Press start to lock the mouse pointer
+ - Move with W, A, S, D 
+ - Look around with the mouse
+ - Walk close to a control unit and press E to activate it
+ - Once the reactor turns on, the exit door opens and a 10 second countdown begins
+ - Escape through the opened door before the countdown reaches zero
+ Win condition:
+ You win by leaving the room through the opened door before the reactor overload timer reaches zero.
+ Fail condition:
+ If the countdown reaches zero before you escape, the mission fails and the reactor overload sequence is triggered.
+ Notes:
+ The game uses pointer lock therefore have to click inside the start screen to control the camera. If the mouse does not move the camera, click the game window again.
